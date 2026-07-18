@@ -1,0 +1,6 @@
+{
+  "name": "나이스 급식 한줄평",
+  "description": "나이스 급식 API를 통해 학교 급식 식단을 조회하고, Gemini AI를 활용해 메뉴에 대한 재치 있고 재미있는 한줄평을 생성하는 웹 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
